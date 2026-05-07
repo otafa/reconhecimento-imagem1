@@ -4,15 +4,15 @@ Trabalho prático aplicando conceitos de programação assistida por IA, contemp
 geração, explicação, refatoração e depuração de código, além de publicação de uma
 página web utilizando GitHub Pages.
 
-## 🌐 Página publicada (GitHub Pages)
+##  Página publicada (GitHub Pages)
 
-👉 **[Acessar a aplicação](https://SEU-USUARIO.github.io/NOME-DO-REPO/)**
+**[Acessar a aplicação](https://SEU-USUARIO.github.io/NOME-DO-REPO/)**
 
 > Após habilitar o GitHub Pages, substitua o link acima pelo URL real.
 
 A página utiliza um modelo de **reconhecimento de gestos** (Joinha 👍, Mão aberta ✋, Punho fechado ✊) treinado no **Teachable Machine** (Google) e integrado via **TensorFlow.js**, com interface refatorada em **Bootstrap 5** (responsiva, com barras de progresso para cada classe).
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```
 .
@@ -28,7 +28,7 @@ A página utiliza um modelo de **reconhecimento de gestos** (Joinha 👍, Mão a
     └── explicacao-pratica4.md       ← Prática 4
 ```
 
-## 🧪 Práticas realizadas
+## Práticas realizadas
 
 ### Prática 1 — IA como Copiloto
 Solicitação de uma função para verificar se um número é primo, com posterior
@@ -47,7 +47,7 @@ Uso do código refatorado da Prática 2 como entrada para a IA, com pedido
 de explicação linha por linha — validando a capacidade da IA de interpretar
 código limpo.
 
-## 🛠️ Ferramentas utilizadas
+## Ferramentas utilizadas
 
 - **Teachable Machine** (Google) — treinamento do modelo
 - **TensorFlow.js** — execução do modelo no navegador
@@ -56,6 +56,6 @@ código limpo.
 - **VS Code + GitHub Copilot** — assistente de código
 - **Python 3** — linguagem das práticas
 
-## 👤 Autor
+## Autor
 
 Luiz Otávio — Ciência da Computação
