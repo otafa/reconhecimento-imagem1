@@ -1,4 +1,7 @@
-# Aula 05 — Programação Assistida por Inteligência Artificial
+# Proejto teste, para faculdade.
+## foi feito totalmente por IA para um aula de engenharia de prompt
+
+## Aula 05 — Programação Assistida por Inteligência Artificial
 
 Trabalho prático aplicando conceitos de programação assistida por IA, contemplando:
 geração, explicação, refatoração e depuração de código, além de publicação de uma
